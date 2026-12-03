@@ -38,9 +38,32 @@ https://huggingface.co/datasets/deepcopy/MathWriting-human
 - OpenCV
 - Matplotlib
 
+
 ## Project Status
 
-Current phase: Project setup and dataset exploration.
+Current phase: Baseline model evaluation completed.
+
+### Completed
+- Explored 500 MathWriting training samples.
+- Analyzed image dimensions, aspect ratios, and LaTeX lengths.
+- Conducted a focused data-quality assessment.
+- Loaded a pretrained TrOCR mathematical recognition model.
+- Evaluated 50 MathWriting validation expressions.
+
+### Preliminary Baseline Results
+- Model: `tjoab/latex_finetuned`
+- Exact-expression accuracy: 56.00%
+- Character error rate (CER): 0.1218
+- Evaluation subset: 50 validation images
+
+These results are preliminary and do not represent
+performance across the full dataset.
+
+### Next Steps
+- Conduct model comparison or fine-tuning experiments.
+- Evaluate recognition improvements.
+- Complete validation and error analysis.
+- Prepare the final technical report and presentation.
 
 ## Future Development
 
