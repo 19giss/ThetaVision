@@ -1,0 +1,51 @@
+sample_id,reference,prediction,exact_match
+1a71fe1b4ba8c1e0,\frac{\partial\psi}{\partial t}=P\psi,\frac{\partial\psi}{\partial t}=P\psi,True
+eae2e11d759ca8f2,C_{0}=D/V_{blood},"C_{0}=D/V_{6}log_{0,0}",False
+78196cb85e532fc4,e^{2}/\hbar c\approx1/137,e^{2}/\hbar c\approx1/137,True
+d8e0ecbce95793df,"nassoc(S,\overline{S})","nussoc(\zeta,\zeta)",False
+d1f51250016b3301,Eq.1\frac{dV}{dx}=w,E_{q}\cdot1\frac{dV}{dx}=\omega,False
+25ceeefd79f1e948,\underline{r},\underline{r},True
+f27bdca33a0e9e4c,\hat{K}_{G},\hat{K}_{G},True
+3c14fd0e0e559828,\int_{0}^{1}f(r)g(r)rdr,\int_{0}^{n}f(r)g(dr,False
+ee746e942bda8dd3,\sigma_{b}=P\cdot\hat{n}_{out},\sigma_{b}=P\cdot\hat{n}_{\gamma_{m}}t,False
+211d7a94a9a6114d,W_{i}^{*}=\frac{Rgq_{bi}}{F_{i}u*^{3}},W_{i}^{*}=\frac{R_{gq_{i}}{F_{i}u_{*}^{*}},False
+1d5e3dbf10beabef,z\rightarrow-z^{5}+z_{0},z\rightarrow-z^{5}+z_{0},True
+2b45f94954b97ba9,1/(d_{i}d_{j})^{1/2},1/(\partial_{i}d_{j})^{1/2},False
+b194bd59ed7a8de8,t_{r}^{\prime}=t-\frac{1}{c}|r-r^{\prime}|,t_{r}^{\prime}=t-\frac{1}{c}|r-r^{\prime}|,True
+76b4cf6be8ac54ff,\frac{\partial h}{\partial z_{j}^{-}},\frac{\partial n}{\partial z\rho},False
+7fce4e202f9bed0a,{j^{\lambda}}^{y},i^{\lambda y},False
+4135fb81e4a4e225,R_{i}\rightarrow R=\prod R_{i},R_{i}\rightarrow R=\prod R_{i},True
+1d2892f417c135b1,\int_{0}^{1}\phi(p)dp=1,\int_{0}^{1}\phi(p)dp=1,True
+b83e5b3c1d37662b,"H(x)=1_{(0,\infty)}(x)","H(x)=1_{(0,\infty)}(x)",True
+0ba1f26f5efa2d00,\tilde{x}_{0},\tilde{x}_{0},True
+165d91365adc0857,\sqrt{n}/ln(\sqrt{n}),\sqrt{n}/ln(\sqrt{n}),True
+2806bc8fb4181638,a^{\prime}=\lambda_{1}a+\lambda_{2}b,"a^{\prime}=\lambda,e+\lambda,b",False
+716130671821449c,\lambda=\mu_{1}^{2}+\cdot\cdot\cdot+\mu_{k}^{2},\lambda=\mu_{1}^{2}f^{...}+\mu_{k}^{2},False
+f3154502038b925c,\int_{0}^{t}Z_{s}ds,\int_{0}^{2}Z_{s}ds,False
+b51989a7820295ec,D_{X}(p+tA)=0,D_{X}(p+tA)=0,True
+d96a9353dc9648f2,\Delta T=\dot{Q}R,\Delta T=\dot{Q}R,True
+0d7bba4a4967e339,H_{1}(G;Z)=0,H_{1}(G;Z)=0,True
+fedf8c549f02810a,\prod_{i=0}^{k-1}(x-i)^{n},\prod_{i=0}^{k-1}(x-i)^{N},False
+5db8e6a2ee3458d9,V(r)=\frac{1}{2}m_{0}\omega^{2}r^{2},V(r)=\frac{1}{2}m_{0}w^{2}r^{2},False
+1a4ec0cfeeeccbdb,Z_{L}=R_{L}(\omega)+jX_{L}(\omega),\zeta_{2}=R_{2}(c\omega)+j\tau_{z}(c\omega),False
+39e8288222dfe861,\partial_{t}L=\frac{1}{2}\nabla^{2}L,\partial_{+}L=\frac{1}{2}\nabla^{2}L,False
+0f4311ad0026f12f,\hat{r}\cdot\hat{e}_{3},\hat{r}\cdot\hat{e}_{3},True
+06dbda33dee71d6e,"c_{1},c_{2},...\in k","C_{1},C_{2},...\in K",False
+c398b8a3fea8af4a,\overline{op_{1}}^{\prime},\overline{q_{1}}^{\prime},False
+03c3da1a7fdbabf1,A=(a_{ij}),A=(a_{ij},False
+33cce06265de1551,\varphi\vdash\neg\psi,\varphi\vdash\neg\psi,True
+06cb5f50a231e729,\sqrt{n}/ln(\sqrt{n}),\sqrt{n}/ln(\sqrt{n}),True
+d50d8d8190b9df6d,"A=\{A_{ij}\}_{i,j=0}^{p-1}","A=\{A_{ij}\}_{i,j=0}^{p-1}",True
+07f2fabdaca7fd91,C=\frac{6000}{200-2x},C=\frac{6000}{200-2x},True
+515a0435437bd7ad,\frac{\partial W}{\partial t}=F_{E}\cdot v,\frac{\partial W}{\partial t}=F_{\epsilon}\cdot v,False
+4956f72c224bac89,A=(\begin{matrix}1&-2\\ 1&-1\end{matrix}),A=(\begin{matrix}1&-2\\ 1&-1\end{matrix}),True
+daa54fec97b018d9,(\begin{matrix}4\\ 2\end{matrix}),(\begin{matrix}4\\ 2\end{matrix}),True
+6db3f8daad916ada,\frac{x}{2\pi}=\frac{y}{2\pi r}=,\frac{x}{2\pi}=\frac{y}{2\pi r}=,True
+78181ad4e91c3b8b,F(r)=-\frac{k}{r^{3}},F(r)=-\frac{k}{r^{3}},True
+25851dc0f2dab895,\lambda_{2}=3-\sqrt{5},\lambda_{2}=3-\sqrt{5},True
+6dbb92449d7ca9e8,\tilde{Q},\tilde{Q},True
+c5d5de6685fd02ba,GH^{\top}=P-P=0,GH^{T}=P-P=0,False
+678ea5ddf47fde4f,-s,-s,True
+d047914037e8645d,\sqrt{-7},\sqrt{-7},True
+65a599a18c46ecdc,x=y=\frac{i}{\sqrt{2}},x=x=\frac{i}{\sqrt{2}},False
+93b43f20fafab7a2,\frac{\partial u}{\partial t}=0,\frac{\partial u}{\partial t}=0,True

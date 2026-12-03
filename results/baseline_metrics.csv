@@ -1,0 +1,2 @@
+model,dataset,split,samples,exact_accuracy,cer,max_new_tokens,num_beams
+tjoab/latex_finetuned,deepcopy/MathWriting-human,val,50,0.56,0.12178956089478045,128,1
