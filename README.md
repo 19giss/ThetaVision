@@ -1,4 +1,4 @@
-# ThetaVision
+# θVision (ThetaVision)
 ### Handwritten Mathematical Expression Recognition Using Deep Learning
 
 **AAI-521 | Applied Computer Vision for AI**  
@@ -249,4 +249,5 @@ An interactive image-upload demonstration may also be developed as a future exte
 
 ChatGPT (OpenAI) was used as an AI-assisted development resource for explaining computer vision concepts, suggesting code structures, assisting with debugging, and supporting the organization and documentation of experiments.
 
-I, Noslinn Gisselle Tosta executed the experiments, reviewed model outputs, interpreted findings, and I'm responsible for verifying the accuracy and academic integrity of the submitted work.
+
+The researcher, Noslinn Gisselle Tosta, executed the experiments, reviewed model outputs, interpreted the findings, and is responsible for verifying the accuracy and academic integrity of the submitted work.
