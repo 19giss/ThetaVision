@@ -10,7 +10,6 @@ University of San Diego
 ---
 
 ## Project Overview
-
 θVision investigates how computer vision models recognize handwritten mathematical expressions and convert them into machine-readable LaTeX notation.
 
 The project examines recognition accuracy, mathematical notation complexity, and common transcription errors. It also evaluates whether additional supervised fine-tuning improves the performance of an existing mathematical handwriting recognition model.
@@ -28,15 +27,12 @@ The research is motivated by the potential use of computer vision in educational
 7. Discuss the implications of recognition reliability for future educational AI applications.
 
 ## Dataset
-
 **Dataset:** Google Research — MathWriting (Human-Written Expressions)
-
 **Hugging Face:** https://huggingface.co/datasets/deepcopy/MathWriting-human
 
 The dataset contains images of handwritten mathematical expressions paired with ground-truth LaTeX transcriptions.
 
 For this project:
-
 - 500 training examples were examined during exploratory data analysis.
 - 500 training examples were used for additional fine-tuning.
 - 50 validation examples were used for baseline and fine-tuned model comparisons.
@@ -58,7 +54,6 @@ The starting checkpoint was already fine-tuned for mathematical recognition.
 During the additional fine-tuning experiment, the vision encoder was frozen while the decoder parameters remained trainable.
 
 ### Fine-Tuning Configuration
-
 | Parameter | Configuration |
 |---|---|
 | Training examples | 500 |
@@ -72,7 +67,6 @@ During the additional fine-tuning experiment, the vision encoder was frozen whil
 | Maximum target length | 128 tokens |
 
 ## Repository Structure
-
 ```text
 ThetaVision/
 ├── README.md
@@ -102,11 +96,9 @@ ThetaVision/
 ```
 
 ## Experimental Workflow
-
 The project is organized into four Google Colab notebooks.
 
 ### Notebook 01 — Exploratory Data Analysis
-
 `notebooks/01_MathWriting_EDA.ipynb`
 
 - Load and visualize MathWriting samples.
@@ -116,7 +108,6 @@ The project is organized into four Google Colab notebooks.
 - Inspect images flagged for unusual dimensions.
 
 ### Notebook 02 — Baseline Model Evaluation
-
 `notebooks/02_Baseline_Model.ipynb`
 
 - Load the pretrained mathematical TrOCR model.
@@ -126,7 +117,6 @@ The project is organized into four Google Colab notebooks.
 - Export baseline predictions and evaluation metrics.
 
 ### Notebook 03 — Model Fine-Tuning
-
 `notebooks/03_Model_FineTuning.ipynb`
 
 - Prepare image tensors and tokenized LaTeX labels.
@@ -137,7 +127,6 @@ The project is organized into four Google Colab notebooks.
 - Perform a paired comparison against the baseline.
 
 ### Notebook 04 — Final Evaluation
-
 `notebooks/04_Final_Evaluation.ipynb`
 
 - Evaluate both models on 150 held-out test expressions.
@@ -179,7 +168,6 @@ A paired bootstrap analysis using 5,000 resamples estimated a 95% confidence int
 These intervals describe uncertainty within the selected test subset and should not be interpreted as population-level guarantees.
 
 ### Error Analysis
-
 Exploratory analysis examined expressions containing:
 
 - Fractions
@@ -194,7 +182,6 @@ The original model performed better across all four examined categories.
 These categories overlap, and category-level accuracy measures complete-expression correctness rather than isolated symbol recognition.
 
 ## Technologies
-
 - Python
 - Google Colab
 - PyTorch
@@ -207,19 +194,58 @@ These categories overlap, and category-level accuracy measures complete-expressi
 
 ## Setup and Reproducibility
 
+The θVision experiments were developed in Python on Google Colab using an NVIDIA Tesla T4 GPU.
+
+### Running the Notebooks
+
 1. Open the notebooks in Google Colab.
 2. Select a GPU runtime, preferably an NVIDIA Tesla T4.
 3. Install the required packages using `requirements.txt` or the installation commands provided in each notebook.
-4. Execute the notebooks in numerical order.
-5. Load the MathWriting dataset from Hugging Face.
-6. Download the original pretrained checkpoint from Hugging Face when prompted by the notebooks.
-7. For the final comparison, provide the fine-tuned checkpoint produced in Notebook 03.
+4. Execute the notebooks in numerical order:
+   - `01_MathWriting_EDA.ipynb` — Dataset exploration and quality assessment.
+   - `02_Baseline_Model.ipynb` — Baseline recognition and evaluation.
+   - `03_Model_FineTuning.ipynb` — Supervised model fine-tuning.
+   - `04_Final_Evaluation.ipynb` — Held-out testing and structured error analysis.
+5. Load the MathWriting dataset from [Hugging Face](https://huggingface.co/datasets/deepcopy/MathWriting-human).
+6. Download the [original pretrained TrOCR checkpoint](https://huggingface.co/tjoab/latex_finetuned) when prompted by the notebooks.
+7. For the final comparison, provide the fine-tuned checkpoint generated in Notebook 03.
 
-The fine-tuned model checkpoint is stored separately in Google Drive and is not included in this GitHub repository.
+### Fine-Tuned Model Checkpoint
 
-Notebook 04 uses a Google Drive path to load the fine-tuned model. Reproducing its inference requires an accessible copy of those weights and may require updating the path.
+The fine-tuned TrOCR model is stored separately in Google Drive because its weights are too large for standard GitHub repository storage.
 
-Saved predictions, metrics, and figures are available in the `results/` folder for independent review.
+**[Access the fine-tuned θVision model checkpoint (Google Drive)](https://drive.google.com/drive/folders/19PUpiDYdHASpKII0m5UYL96qRM_lqy-J?usp=sharing)**
+
+To reproduce the final evaluation:
+
+1. Open the Google Drive link above.
+2. Download the complete `fine_tuned_trocr` folder, including the model weights, tokenizer files, and configuration files.
+3. Upload the folder to your own Google Drive or another directory accessible from Google Colab.
+4. Open `04_Final_Evaluation.ipynb`.
+5. Update the `FINE_TUNED_PATH` variable to point to the location of the downloaded checkpoint.
+6. Run the notebook using a GPU runtime to reproduce the evaluation procedure.
+
+The original notebook uses the following checkpoint location:
+
+`/content/drive/MyDrive/ThetaVision/fine_tuned_trocr`
+
+This path may need to be modified depending on the user's Google Drive organization.
+
+### Saved Experimental Results
+
+The `results/` directory contains the saved model predictions, evaluation metrics, training history, structured error analysis, confidence intervals, and visualizations.
+
+These files allow the experimental findings to be reviewed without downloading or rerunning the trained models.
+
+See [`results/README.md`] for a detailed description of each output file.
+
+### Reproducibility Notes
+
+- The experiments use fixed random seeds where applicable.
+- The training, validation, and test subsets were selected from the beginning of their respective MathWriting data streams.
+- Both model configurations were evaluated on identical test samples using the same inference settings.
+- GPU availability, library versions, and computational differences may affect exact reproduction.
+- The fine-tuned checkpoint must be accessible to reproduce the final model inference.
 
 ## Limitations
 
@@ -246,8 +272,5 @@ Potential extensions include:
 An interactive image-upload demonstration may also be developed as a future extension.
 
 ## AI Assistance and Attribution
-
 ChatGPT (OpenAI) was used as an AI-assisted development resource for explaining computer vision concepts, suggesting code structures, assisting with debugging, and supporting the organization and documentation of experiments.
-
-
 The researcher, Noslinn Gisselle Tosta, executed the experiments, reviewed model outputs, interpreted the findings, and is responsible for verifying the accuracy and academic integrity of the submitted work.
