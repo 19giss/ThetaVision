@@ -1,0 +1,10 @@
+torch
+transformers
+datasets
+accelerate
+pillow
+numpy
+pandas
+matplotlib
+jiwer
+tqdm
