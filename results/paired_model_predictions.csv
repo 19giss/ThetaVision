@@ -1,0 +1,51 @@
+sample_id,reference_baseline,baseline_prediction,baseline_correct,reference_ft,ft_prediction,ft_correct,outcome
+1a71fe1b4ba8c1e0,\frac{\partial\psi}{\partial t}=P\psi,\frac{\partial\psi}{\partial t}=P\psi,True,\frac{\partial\psi}{\partial t}=P\psi,\frac{\partial\psi}{\partial t}=P\psi,True,Both correct
+eae2e11d759ca8f2,C_{0}=D/V_{blood},"C_{0}=D/V_{6}log_{0,0}",False,C_{0}=D/V_{blood},c_{0}=D/V_{6}l_{0k}\rangle,False,Both incorrect
+78196cb85e532fc4,e^{2}/\hbar c\approx1/137,e^{2}/\hbar c\approx1/137,True,e^{2}/\hbar c\approx1/137,e^{2}/\hbar c\approx1/137,True,Both correct
+d8e0ecbce95793df,"nassoc(S,\overline{S})","nussoc(\zeta,\zeta)",False,"nassoc(S,\overline{S})","nossoc(\zeta,S)",False,Both incorrect
+d1f51250016b3301,Eq.1\frac{dV}{dx}=w,E_{q}\cdot1\frac{dV}{dx}=\omega,False,Eq.1\frac{dV}{dx}=w,Eq\cdot1\frac{dV}{dx}=w,False,Both incorrect
+25ceeefd79f1e948,\underline{r},\underline{r},True,\underline{r},\underline{r},True,Both correct
+f27bdca33a0e9e4c,\hat{K}_{G},\hat{K}_{G},True,\hat{K}_{G},\hat{K}_{G},True,Both correct
+3c14fd0e0e559828,\int_{0}^{1}f(r)g(r)rdr,\int_{0}^{n}f(r)g(dr,False,\int_{0}^{1}f(r)g(r)rdr,\int_{0}^{1}f(r)g(d)dr,False,Both incorrect
+ee746e942bda8dd3,\sigma_{b}=P\cdot\hat{n}_{out},\sigma_{b}=P\cdot\hat{n}_{\gamma_{m}}t,False,\sigma_{b}=P\cdot\hat{n}_{out},\sigma_{b}=P\cdot\hat{n}g}g_{t},False,Both incorrect
+211d7a94a9a6114d,W_{i}^{*}=\frac{Rgq_{bi}}{F_{i}u*^{3}},W_{i}^{*}=\frac{R_{gq_{i}}{F_{i}u_{*}^{*}},False,W_{i}^{*}=\frac{Rgq_{bi}}{F_{i}u*^{3}},W_{i}^{*}=\frac{Rgqqqqqqq_{i}}{F_{i}u*^{3}},False,Both incorrect
+1d5e3dbf10beabef,z\rightarrow-z^{5}+z_{0},z\rightarrow-z^{5}+z_{0},True,z\rightarrow-z^{5}+z_{0},z\rightarrow-z^{5}+z_{0},True,Both correct
+2b45f94954b97ba9,1/(d_{i}d_{j})^{1/2},1/(\partial_{i}d_{j})^{1/2},False,1/(d_{i}d_{j})^{1/2},1/(d_{i}\partial_{i})^{1/2},False,Both incorrect
+b194bd59ed7a8de8,t_{r}^{\prime}=t-\frac{1}{c}|r-r^{\prime}|,t_{r}^{\prime}=t-\frac{1}{c}|r-r^{\prime}|,True,t_{r}^{\prime}=t-\frac{1}{c}|r-r^{\prime}|,t_{r}^{\prime}=t-\frac{1}{c}|r-r^{\prime\prime\prime\prime}),False,Regressed
+76b4cf6be8ac54ff,\frac{\partial h}{\partial z_{j}^{-}},\frac{\partial n}{\partial z\rho},False,\frac{\partial h}{\partial z_{j}^{-}},\frac{\partial n}{\partial z\rho},False,Both incorrect
+7fce4e202f9bed0a,{j^{\lambda}}^{y},i^{\lambda y},False,{j^{\lambda}}^{y},i^{\lambda y},False,Both incorrect
+4135fb81e4a4e225,R_{i}\rightarrow R=\prod R_{i},R_{i}\rightarrow R=\prod R_{i},True,R_{i}\rightarrow R=\prod R_{i},R_{i}\rightarrow R=\prod R_{i},True,Both correct
+1d2892f417c135b1,\int_{0}^{1}\phi(p)dp=1,\int_{0}^{1}\phi(p)dp=1,True,\int_{0}^{1}\phi(p)dp=1,\int_{0}^{1}p(p)dp=1,False,Regressed
+b83e5b3c1d37662b,"H(x)=1_{(0,\infty)}(x)","H(x)=1_{(0,\infty)}(x)",True,"H(x)=1_{(0,\infty)}(x)","H(X)=1_{(0,\infty)}(X)",False,Regressed
+0ba1f26f5efa2d00,\tilde{x}_{0},\tilde{x}_{0},True,\tilde{x}_{0},\tilde{X}_{0}},False,Regressed
+165d91365adc0857,\sqrt{n}/ln(\sqrt{n}),\sqrt{n}/ln(\sqrt{n}),True,\sqrt{n}/ln(\sqrt{n}),\sqrt{n}/ln(\sqrt{n}),True,Both correct
+2806bc8fb4181638,a^{\prime}=\lambda_{1}a+\lambda_{2}b,"a^{\prime}=\lambda,e+\lambda,b",False,a^{\prime}=\lambda_{1}a+\lambda_{2}b,"a^{\prime}=\lambda,e+b,b",False,Both incorrect
+716130671821449c,\lambda=\mu_{1}^{2}+\cdot\cdot\cdot+\mu_{k}^{2},\lambda=\mu_{1}^{2}f^{...}+\mu_{k}^{2},False,\lambda=\mu_{1}^{2}+\cdot\cdot\cdot+\mu_{k}^{2},\lambda=\mu_{1}^{2}f^{...+\mu_{k}^{2},False,Both incorrect
+f3154502038b925c,\int_{0}^{t}Z_{s}ds,\int_{0}^{2}Z_{s}ds,False,\int_{0}^{t}Z_{s}ds,\int_{0}^{2}2}z_{5}ds,False,Both incorrect
+b51989a7820295ec,D_{X}(p+tA)=0,D_{X}(p+tA)=0,True,D_{X}(p+tA)=0,D_{X}(p++A)=0,False,Regressed
+d96a9353dc9648f2,\Delta T=\dot{Q}R,\Delta T=\dot{Q}R,True,\Delta T=\dot{Q}R,\Delta T=\dot{Q}R},False,Regressed
+0d7bba4a4967e339,H_{1}(G;Z)=0,H_{1}(G;Z)=0,True,H_{1}(G;Z)=0,"H,CG,z)=0",False,Regressed
+fedf8c549f02810a,\prod_{i=0}^{k-1}(x-i)^{n},\prod_{i=0}^{k-1}(x-i)^{N},False,\prod_{i=0}^{k-1}(x-i)^{n},\prod_{i=0}^{k-1}(x-i)^{N},False,Both incorrect
+5db8e6a2ee3458d9,V(r)=\frac{1}{2}m_{0}\omega^{2}r^{2},V(r)=\frac{1}{2}m_{0}w^{2}r^{2},False,V(r)=\frac{1}{2}m_{0}\omega^{2}r^{2},V(r)=\frac{1}{2}m_{0}w^{2}r^{2},False,Both incorrect
+1a4ec0cfeeeccbdb,Z_{L}=R_{L}(\omega)+jX_{L}(\omega),\zeta_{2}=R_{2}(c\omega)+j\tau_{z}(c\omega),False,Z_{L}=R_{L}(\omega)+jX_{L}(\omega),z_{2}=Rz(c\omega)+jz(w),False,Both incorrect
+39e8288222dfe861,\partial_{t}L=\frac{1}{2}\nabla^{2}L,\partial_{+}L=\frac{1}{2}\nabla^{2}L,False,\partial_{t}L=\frac{1}{2}\nabla^{2}L,\partial_{t}L=\frac{1}{2}\nabla^{2}L,True,Improved
+0f4311ad0026f12f,\hat{r}\cdot\hat{e}_{3},\hat{r}\cdot\hat{e}_{3},True,\hat{r}\cdot\hat{e}_{3},\hat{r}\cdot e}_{3},False,Regressed
+06dbda33dee71d6e,"c_{1},c_{2},...\in k","C_{1},C_{2},...\in K",False,"c_{1},c_{2},...\in k","C_{1},C_{2},...\infty\infty k",False,Both incorrect
+c398b8a3fea8af4a,\overline{op_{1}}^{\prime},\overline{q_{1}}^{\prime},False,\overline{op_{1}}^{\prime},\overline{q}_{1}^{\prime}},False,Both incorrect
+03c3da1a7fdbabf1,A=(a_{ij}),A=(a_{ij},False,A=(a_{ij}),A=(a_{ij},False,Both incorrect
+33cce06265de1551,\varphi\vdash\neg\psi,\varphi\vdash\neg\psi,True,\varphi\vdash\neg\psi,\varphi^{\dagger}}^{\dagger}}^{\dagger}},False,Regressed
+06cb5f50a231e729,\sqrt{n}/ln(\sqrt{n}),\sqrt{n}/ln(\sqrt{n}),True,\sqrt{n}/ln(\sqrt{n}),\sqrt{n}/ln(\sqrt{n}),True,Both correct
+d50d8d8190b9df6d,"A=\{A_{ij}\}_{i,j=0}^{p-1}","A=\{A_{ij}\}_{i,j=0}^{p-1}",True,"A=\{A_{ij}\}_{i,j=0}^{p-1}","A=\{\Delta A_{i,j}\}_{i,j=0}^{p-1}",False,Regressed
+07f2fabdaca7fd91,C=\frac{6000}{200-2x},C=\frac{6000}{200-2x},True,C=\frac{6000}{200-2x},c=\frac{6000}{200-2x},False,Regressed
+515a0435437bd7ad,\frac{\partial W}{\partial t}=F_{E}\cdot v,\frac{\partial W}{\partial t}=F_{\epsilon}\cdot v,False,\frac{\partial W}{\partial t}=F_{E}\cdot v,\frac{\partial W}{\partial t}=F_{t}\cdot v,False,Both incorrect
+4956f72c224bac89,A=(\begin{matrix}1&-2\\ 1&-1\end{matrix}),A=(\begin{matrix}1&-2\\ 1&-1\end{matrix}),True,A=(\begin{matrix}1&-2\\ 1&-1\end{matrix}),A=(\begin{matrix}1&-2\\ 1&-1\end{matrix}),True,Both correct
+daa54fec97b018d9,(\begin{matrix}4\\ 2\end{matrix}),(\begin{matrix}4\\ 2\end{matrix}),True,(\begin{matrix}4\\ 2\end{matrix}),(\begin{matrix}4\\ 2\end{matrix}),True,Both correct
+6db3f8daad916ada,\frac{x}{2\pi}=\frac{y}{2\pi r}=,\frac{x}{2\pi}=\frac{y}{2\pi r}=,True,\frac{x}{2\pi}=\frac{y}{2\pi r}=,\frac{x}{2\pi}=\frac{y}{2\pi r}=,True,Both correct
+78181ad4e91c3b8b,F(r)=-\frac{k}{r^{3}},F(r)=-\frac{k}{r^{3}},True,F(r)=-\frac{k}{r^{3}},F(r)=-\frac{k}{r^{3}},True,Both correct
+25851dc0f2dab895,\lambda_{2}=3-\sqrt{5},\lambda_{2}=3-\sqrt{5},True,\lambda_{2}=3-\sqrt{5},\lambda_{2}=3-\sqrt{5},True,Both correct
+6dbb92449d7ca9e8,\tilde{Q},\tilde{Q},True,\tilde{Q},\tilde{Q},True,Both correct
+c5d5de6685fd02ba,GH^{\top}=P-P=0,GH^{T}=P-P=0,False,GH^{\top}=P-P=0,GH^{T}=P-P=0,False,Both incorrect
+678ea5ddf47fde4f,-s,-s,True,-s,-S,False,Regressed
+d047914037e8645d,\sqrt{-7},\sqrt{-7},True,\sqrt{-7},\sqrt{-7},True,Both correct
+65a599a18c46ecdc,x=y=\frac{i}{\sqrt{2}},x=x=\frac{i}{\sqrt{2}},False,x=y=\frac{i}{\sqrt{2}},x=Y=\frac{i}{\sqrt{2}},False,Both incorrect
+93b43f20fafab7a2,\frac{\partial u}{\partial t}=0,\frac{\partial u}{\partial t}=0,True,\frac{\partial u}{\partial t}=0,\frac{\partial u}{\partial t}=0,True,Both correct
