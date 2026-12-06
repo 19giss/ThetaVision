@@ -1,5 +1,4 @@
-
-# ThetaVision — Evaluation Results
+# θVision — Evaluation Results
 
 This folder contains the experimental outputs generated during
 the ThetaVision handwritten mathematical expression recognition
