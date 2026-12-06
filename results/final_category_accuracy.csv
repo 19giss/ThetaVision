@@ -1,0 +1,5 @@
+category,samples,baseline_accuracy,fine_tuned_accuracy,accuracy_change_pp
+fraction,41,0.36585365853658536,0.2926829268292683,-7.3170731707317085
+superscript,63,0.4126984126984127,0.25396825396825395,-15.873015873015872
+subscript,75,0.32,0.16,-16.0
+greek_symbol,50,0.32,0.16,-16.0
